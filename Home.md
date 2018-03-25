@@ -1,6 +1,6 @@
 # Coursera
 
-I'm trying sorta improve myself and my knowledges. So there are gonna be some tasks and projects showing my Coursera progress and saving my solutions.
+I'm trying improve myself and my knowledges. So there are gonna be some tasks and projects showing my Coursera progress and saving my solutions.
 
 ### Repo folders:
 * [YandexML](/sunshykin/Coursera/tree/master/YandexML) (https://www.coursera.org/learn/vvedenie-mashinnoe-obuchenie/home)
