@@ -6,3 +6,4 @@ I'm trying improve myself and my knowledges. So there are gonna be some tasks an
 * [YandexML](/sunshykin/Coursera/tree/master/YandexML) (https://www.coursera.org/learn/vvedenie-mashinnoe-obuchenie/home)
    1. [Week 1](/sunshykin/Coursera/tree/master/YandexML/Week1)
    2. [Week 2](/sunshykin/Coursera/tree/master/YandexML/Week2)
+   3. [Week 3](/sunshykin/Coursera/tree/master/YandexML/Week3)
