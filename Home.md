@@ -7,3 +7,4 @@ I'm trying improve myself and my knowledges. So there are gonna be some tasks an
    1. [Week 1](/sunshykin/Coursera/tree/master/YandexML/Week1)
    2. [Week 2](/sunshykin/Coursera/tree/master/YandexML/Week2)
    3. [Week 3](/sunshykin/Coursera/tree/master/YandexML/Week3)
+   4. [Week 4](/sunshykin/Coursera/tree/master/YandexML/Week4)
